@@ -6,18 +6,14 @@ Hình ảnh giới thiệu cho hai bộ thẻ Anki **Destination B1&2** và **De
 Both decks are free. Author: **Nam Nguyen**.
 
 ## Destination C1&2
-| | |
-|---|---|
-| ![front](images/c12/front-academic-light.png) | ![back](images/c12/back-academic-light.png) |
-| ![front dark](images/c12/front-put-in-dark.png) | ![back dark](images/c12/back-put-in-dark.png) |
-| ![quiz](images/c12/quiz-multiple-choice-light.png) | ![typing](images/c12/quiz-typing-wrong-dark.png) |
+![Desktop – recognition cards](images/c12/pc-recognition.png)
+![Desktop – quiz cards](images/c12/pc-quiz.png)
+![Mobile](images/c12/mobile.png)
 
 ## Destination B1&2
-| | |
-|---|---|
-| ![front](images/b12/front-challenge-light.png) | ![back](images/b12/back-challenge-light.png) |
-| ![front dark](images/b12/front-gym-dark.png) | ![back dark](images/b12/back-gym-dark.png) |
-| ![quiz](images/b12/quiz-multiple-choice-light.png) | ![typing](images/b12/quiz-typing-wrong-dark.png) |
+![Desktop – recognition cards](images/b12/pc-recognition.png)
+![Desktop – quiz cards](images/b12/pc-quiz.png)
+![Mobile](images/b12/mobile.png)
 
 ## Support the author · Ủng hộ tác giả
 ![donate](images/donate.png)
